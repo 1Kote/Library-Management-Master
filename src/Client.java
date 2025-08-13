@@ -1,11 +1,13 @@
 
 public class Client
 {
+    //Atributos da classe
     private String cpf;
     private String name;
     private String email;
     private String phoneNumber;
 
+    //Construtor
     public Client(String cpf, String name, String email, String phoneNumber)
     {
         this.cpf = cpf;
@@ -50,6 +52,8 @@ public class Client
         this.phoneNumber = phoneNumber;
     }
 
+
+    //Formatação
     public String toString()
     {
         return  "\n---------Cliente---------"  +

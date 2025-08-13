@@ -2,6 +2,7 @@ import java.time.LocalDate;
 
 public class Book
 {
+    //Atributos da classe
     private String title;
     private String author;
     private int pages;

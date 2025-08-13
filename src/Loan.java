@@ -2,6 +2,7 @@ import java.time.LocalDate;
 
 public class Loan
 {
+    //Atributos da classe
     Book book;
     Client client;
     LocalDate loanDate;
@@ -9,6 +10,7 @@ public class Loan
     LocalDate realReturnDate;
     double delayFee;
 
+    //Construtor
     public Loan(Book book, Client client, LocalDate loanDate, LocalDate expectedReturnDate)
     {
         this.book = book;
@@ -61,6 +63,7 @@ public class Loan
     public void setRealReturnDate(LocalDate realReturnDate) { this.realReturnDate = realReturnDate; }
     public void setDelayFee(double delayFee) { this.delayFee = delayFee; }
 
+    //Formatação
     public String toString()
     {
         String loanDetails =    "\n-------Dados do aluguel--------" +
